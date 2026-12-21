@@ -1,14 +1,16 @@
 # Working on PenthouseFM: rules for AI agents
 
 This repo is shared by more than one AI coding agent (Claude, Codex, Gemini CLI or others) and by Max,
-who owns it. Read this file and [docs/PLAN.md](docs/PLAN.md) before you change anything.
+who owns it. This repo (`maaax6/penthousefm-studio`) is private and holds the code. Player downloads and
+updates are published separately to the public repo `maaax6/penthousefm-player`, which holds only a README and
+releases. Read this file and [docs/PLAN.md](docs/PLAN.md) before you change anything.
 
 ## What's here
 
 | Folder / file | What it is | Status |
 |---|---|---|
 | `app.py`, `penthouse.py`, `station.py`, `tests/` | **PenthouseFM Studio**, the current desktop app (Python, tkinter). Chops mixes, builds shows, sends them to AzuraCast. | Live. Keep working until the new Studio replaces it. |
-| `player-rs/` | **PenthouseFM Player**, the mini desktop player (Rust). Friends get it from GitHub Releases and it updates itself. | Live. Releases are signed; see below. |
+| `player-rs/` | **PenthouseFM Player**, the mini desktop player (Rust). Friends get it from GitHub Releases and it updates itself. | Live. Releases are signed and go to the public `maaax6/penthousefm-player` repo; see below. |
 | `studio/` | The new Studio and AzuraCast manager. | Planned, see `docs/PLAN.md`. |
 | `web/` | The new public player page. | Planned, see `docs/PLAN.md`. |
 | `docs/` | The plan, decisions and API notes. | |

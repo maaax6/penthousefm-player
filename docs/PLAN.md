@@ -67,7 +67,7 @@ studio/
 
 | M | What | Done when |
 |---|---|---|
-| 0 | Studio source in the repo; `AGENTS.md`; this plan agreed | Max merges both PRs |
+| 0 | Source in the private `penthousefm-studio` repo; `AGENTS.md`; this plan agreed | Max agrees the plan |
 | 1 | Check the current station link against the real station (`STATION-NOTES.md` checks 1–5) | Each check has a result written down |
 | 2 | `studio/` skeleton: window, settings, API key in the keychain, Connect test | Opens on Windows and shows "Connected to PenthouseFM" |
 | 3 | AzuraCast client + fake station covering everything in the table | Tests pass against the fake station |
